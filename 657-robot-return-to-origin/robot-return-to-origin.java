@@ -13,7 +13,7 @@ class Solution {
         //     }
         // }
         // return sum==0?true:false;
-
+        if(moves.length()%2!=0) return false;
         int y=0;
         int x=0;
         for(char c:moves.toCharArray()){
